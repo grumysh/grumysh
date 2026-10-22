@@ -1,4 +1,4 @@
-## <img height="50" width="50" alt="" src="https://media.giphy.com/media/ebNrLlrnIepNUFAA3P/giphy.gif"/> Hi there. I'm Andrea
+## Hi there. I'm Andrea
 
 Co-founder, Tech Lead and Software Developer at [Ashara Studios](https://asharastudios.com)
 <br />
