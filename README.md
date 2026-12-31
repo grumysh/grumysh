@@ -22,7 +22,8 @@ Co-founder of [Ashara Studios](https://asharastudios.com). Currently building AI
 <img width="450" align="center" alt="GitHub stats" src="./profile/stats.svg" /> <img width="330" align="center" alt="Top languages" src="./profile/top-langs.svg" />
 
 
-[theSandbox]:https://www.sandbox.game/en/users/grumysh/5ee44d93-7db6-42b4-8877-ea97a6cf140e/
-[twitter]:https://twitter.com/Grumysh
-[instagram]:https://www.instagram.com/grumysh/
-[linkedin]:https://www.linkedin.com/in/grumysh/
+### My Projects
+
+- ⚙️ [Backend](https://github.com/search?q=user%3Agrumysh+topic%3Abackend&type=repositories)
+- 🎨 [Frontend](https://github.com/search?q=user%3Agrumysh+topic%3Afrontend&type=repositories)
+- 🤖 [IA](https://github.com/search?q=user%3Agrumysh+topic%3Aia&type=repositories)
