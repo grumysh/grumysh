@@ -1,7 +1,12 @@
 ## Hi there. I'm Andrea
 
-Co-founder, Tech Lead and Software Developer at [Ashara Studios](https://asharastudios.com)
-<br />
+Full Stack Software Engineer from Bogotá, Colombia · 8+ years building web products end to end with Node.js, TypeScript, React and AWS.
+
+Co-founder of [Ashara Studios](https://asharastudios.com). Currently building AI agents with the Claude API.
+
+🔎 Open to Software Engineer roles.
+
+**Stack**: Node.js · TypeScript · React · MongoDB · PostgreSQL · AWS · Docker · CI/CD · Claude API
 
 ### <img height="40" width="40" alt="" src="https://user-images.githubusercontent.com/29903400/192078625-73995a29-00c7-4e94-9efa-77a1957ef8c3.png">Connect with me 
 
