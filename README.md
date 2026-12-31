@@ -10,9 +10,8 @@ Co-founder of [Ashara Studios](https://asharastudios.com). Currently building AI
 
 ### <img height="40" width="40" alt="" src="https://user-images.githubusercontent.com/29903400/192078625-73995a29-00c7-4e94-9efa-77a1957ef8c3.png">Connect with me 
 
-[<img align="left" alt="twitter" src="https://img.shields.io/badge/twitter-%231877F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />][twitter]
-[<img align="left" alt="instagram" src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />][instagram]
 [<img align="left" alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />][linkedin]
+[<img align="left" alt="twitter" src="https://img.shields.io/badge/twitter-%231877F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />][twitter]
 
 <br />
 <br />
@@ -23,7 +22,8 @@ Co-founder of [Ashara Studios](https://asharastudios.com). Currently building AI
 
 
 ### My Projects
-
-- ⚙️ [Backend](https://github.com/search?q=user%3Agrumysh+topic%3Abackend&type=repositories)
-- 🎨 [Frontend](https://github.com/search?q=user%3Agrumysh+topic%3Afrontend&type=repositories)
 - 🤖 [IA](https://github.com/search?q=user%3Agrumysh+topic%3Aia&type=repositories)
+
+
+[twitter]:https://twitter.com/Grumysh
+[linkedin]:https://www.linkedin.com/in/grumysh/
